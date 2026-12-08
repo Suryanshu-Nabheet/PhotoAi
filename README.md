@@ -66,9 +66,8 @@ This application follows a **"Local-First, Cloud-Compatible"** storage policy.
 
 ---
 
-## License & Attribution
+## License
 
-**Designed and Developed by Suryanshu Nabheet.**
-All rights reserved © 2025.
+MIT — see [LICENSE](LICENSE).
 
-This codebase is polished, production-ready, and structured for immediate deployment.
+Developed by Suryanshu Nabheet.
