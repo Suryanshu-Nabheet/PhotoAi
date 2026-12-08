@@ -1,8 +1,8 @@
 # PhotoAI
 
-**Created & Engineered by Suryanshu Nabheet**
+**Created by Suryanshu Nabheet**
 
-A SaaS platform for AI model training and image generation. Built with a focus on scalability, security, and clean architecture.
+Train your own image model from 10 photos and generate images in preset styles. Built with Next.js, Clerk for authentication, and FAL.ai for image models.
 
 ---
 
@@ -40,13 +40,13 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Features
 
-- **Custom Face Training**: Train your own LoRA models with 10 photos.
-- **Professional Generation**: 5 Hardcoded styles (Headshots, Cinematic, Fashion, etc.).
+- **Custom face training**: Train your own LoRA models with 10 photos.
+- **Preset styles**: 5 built-in styles (headshots, cinematic, fashion, and more).
 - **Zero-Config Database**:
   - Automatically creates a local database on startup.
   - **No external setup required**.
   - All data stays on your machine (`db.json`).
-- **Enterprise Security**: Clerk authentication & full data isolation per user.
+- **Per-user isolation**: Clerk authentication, with trained models and images kept separate per user.
 
 ---
 
@@ -62,7 +62,7 @@ Open [http://localhost:3000](http://localhost:3000).
 This application follows a **"Local-First, Cloud-Compatible"** storage policy.
 
 - **Local**: By default, all trained models and images are stored in `db.json` on your machine. This file is **never committed** to Git.
-- **Clean**: The code is structured to keep your repository spotless. Only source code is tracked; user data remains private.
+- Only source code is tracked in Git; user data stays local.
 
 ---
 
